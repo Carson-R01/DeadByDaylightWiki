@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev -w frontend",
+    "dev:backend": "dotnet run --project backend/DeadByDaylightWiki.Api.csproj",
+    "build:backend": "dotnet build backend/DeadByDaylightWiki.Api.csproj",
+    "build": "npm run build -w frontend"
+  }
+}

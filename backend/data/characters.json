@@ -1,0 +1,22 @@
+[
+  {
+    "id": "dwight",
+    "displayName": "Dwight Fairfield",
+    "role": "EPlayerRole::VE_Camper"
+  },
+  {
+    "id": "meg",
+    "displayName": "Meg Thomas",
+    "role": "EPlayerRole::VE_Camper"
+  },
+  {
+    "id": "trapper",
+    "displayName": "The Trapper",
+    "role": "EPlayerRole::VE_Slasher"
+  },
+  {
+    "id": "wraith",
+    "displayName": "The Wraith",
+    "role": "EPlayerRole::VE_Slasher"
+  }
+]
